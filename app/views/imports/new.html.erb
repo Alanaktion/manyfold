@@ -35,6 +35,7 @@
             <ul class="list-unstyled">
               <li><%= ((SiteSettings.cults3d_api_key.present? && SiteSettings.cults3d_api_username.present?) ? "✅" : "❌") %> <%= t "sites.cults3d" %></li>
               <li><%= (SiteSettings.myminifactory_api_key.present? ? "✅" : "❌") %> <%= t "sites.myminifactory" %></li>
+              <li><%= (SiteSettings.sketchfab_api_key.present? ? "✅" : "❌") %> <%= t "sites.sketchfab" %></li>
               <li><%= (SiteSettings.thingiverse_api_key.present? ? "✅" : "❌") %> <%= t "sites.thingiverse" %></li>
             </ul>
             <%= link_to t(".integration_settings"), integrations_settings_path if policy(:settings).index? %>

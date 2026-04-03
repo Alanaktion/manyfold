@@ -105,6 +105,9 @@ en:
       thingiverse_api_key:
         help_html: Create a "web app" in the <a href="https://www.thingiverse.com/developers/my-apps">Thingiverse developer console</a>, and paste the "app token" here.
         label: API key
+      sketchfab_api_key:
+        help_html: Copy your API token from the <a href="https://sketchfab.com/settings/password">Sketchfab account settings</a>.
+        label: API token
     multiuser:
       approve_signups:
         help: All new accounts must be approved by a moderator before they can sign in.

@@ -100,6 +100,7 @@ class SettingsController < ApplicationController
     SiteSettings.cults3d_api_key = settings[:cults3d_api_key]
     SiteSettings.myminifactory_api_key = settings[:myminifactory_api_key]
     SiteSettings.thingiverse_api_key = settings[:thingiverse_api_key]
+    SiteSettings.sketchfab_api_key = settings[:sketchfab_api_key]
   end
 
   def check_owner_permission
